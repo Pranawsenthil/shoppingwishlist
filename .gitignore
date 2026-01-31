@@ -1,0 +1,63 @@
+# =========================
+# Node / Backend
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+
+# =========================
+# React / Frontend
+# =========================
+build/
+dist/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Editor / IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Logs
+# =========================
+logs
+*.log
+
+# =========================
+# Cache
+# =========================
+.cache
+.parcel-cache
+
+# =========================
+# Optional: uploads / temp
+# =========================
+uploads/
+tmp/
+temp/
+# Backend
+backend/node_modules/
+backend/.env
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+# Common
+.env
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
